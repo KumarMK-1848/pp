@@ -1,6 +1,6 @@
 import { test } from "@playwright/test";
 
-test.only("demo", async ({ browser }) => {
+test("demo", async ({ browser }) => {
   let context = await browser.newContext();
   let page = await context.newPage();
   // await page.goto("https://demoapps.qspiders.com/ui?scenario=1");
