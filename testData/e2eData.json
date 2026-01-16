@@ -1,0 +1,10 @@
+{
+  "url": "http://49.249.28.218:8081/TestServer/Build/Small_CRM/",
+  "name": "kumar mk",
+  "email": "kumar1@gmail.com",
+  "password": "12345",
+  "cnpassword": "12345",
+  "contact": "9876543210",
+  "subject": "logo missmatch",
+  "description": "logo is not aligned properly and it is overlapping over other element"
+}
